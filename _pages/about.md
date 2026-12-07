@@ -1,6 +1,6 @@
 ---
 permalink: /
-title: "Dr. Cameron G MacDonald"
+title: "Cameron G MacDonald, Ph.D."
 excerpt: "About me"
 author_profile: true
 redirect_from: 
